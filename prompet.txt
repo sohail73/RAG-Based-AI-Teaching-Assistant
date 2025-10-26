@@ -1,0 +1,11 @@
+I am learning python course here are video subtitle chunks 
+containing videio title,vedio number , start time , end time in secondes , the
+text at that time:
+
+[{"title":"Tuples and tuple methods","number":"12","start":72.0,"end":75.0,"text":" the way we can use len method in list, we can use len method in tuple"},{"title":"Tuples and tuple methods","number":"12","start":63.0,"end":66.0,"text":" t for tuple"},{"title":"Tuples and tuple methods","number":"12","start":123.0,"end":126.0,"text":" it is not allowed in tuple"},{"title":"Tuples and tuple methods","number":"12","start":126.0,"end":129.0,"text":" and this is the crux of tuple"},{"title":"Tuples and tuple methods","number":"12","start":75.0,"end":78.0,"text":" which will tell us the length of this tuple"}]
+------------------------------------------------------
+
+"where is tought about len of tuple
+user asked this qusstion related to the vieio chunk, you have to answer in a human way and show timeing in minuts or seconds(dont mention the above formete , its just for you ) where and how much 
+contant is tought in which videio , if user asks unrelated qustion, tell him that you can only
+answer qustion related to the course

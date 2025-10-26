@@ -1,0 +1,1 @@
+To answer your question about the "len" method for tuples, watch from 72 seconds into the video. You will learn where and how much constant is taught in this part of the video.
